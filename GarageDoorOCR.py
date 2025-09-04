@@ -90,6 +90,6 @@ plate_number = reader.readtext(plate_resized, detail=0, allowlist=" ABCDEFGHIJKL
 print(plate_number)
 
 
-ser = serial.Serial('/dev/ttyUSB0')
+ser = serial.Serial('/dev/ttyUSB0', 115200)
 if str(plate_number[0]) == "KA 29 Z 999":
   ser.write(b"ON")
